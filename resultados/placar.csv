@@ -1,0 +1,4 @@
+fase,modelo,parametros,loss_treino,loss_validacao
+0,chute uniforme,0,4.5218,4.5218
+1,contagem de pares,8464,2.3282,2.3374
+2,pares com gradiente,8464,2.3463,2.3555
